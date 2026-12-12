@@ -1,0 +1,22 @@
+name: Bug
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: The exact commands or steps. Paste error messages as text.
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: Version and system
+      placeholder: "0.1.0, Node 22, macOS 15"
